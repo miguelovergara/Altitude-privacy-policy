@@ -4,7 +4,7 @@ Android app that displays real-time altitude readings from multiple sources: bar
 
 ## Features
 
-- Six altitude models side-by-side (barometric formulas + GPS MSL/WGS84)
+- Five altitude models side-by-side (barometric formulas + GPS MSL/WGS84)
 - QNH fetched automatically from Open-Meteo (no API key required)
 - Tap any row for an explanation of the field, its formula, accuracy rating, and recommended use case
 - Graceful degradation: shows N/A when barometer, GPS, or internet is unavailable
