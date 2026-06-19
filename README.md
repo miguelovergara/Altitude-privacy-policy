@@ -12,7 +12,7 @@ Android app that displays real-time altitude readings from multiple sources: bar
 ## Requirements
 
 - Android API 31+ (minSdk); API 34+ recommended for GPS MSL altitude
-- Device with barometer
+- Device with barometer (optional — GPS altitudes work without one)
 - `ACCESS_FINE_LOCATION` permission granted at runtime
 
 ## Altitude Models
@@ -30,6 +30,9 @@ Android app that displays real-time altitude readings from multiple sources: bar
 Single-screen MVVM with Jetpack Compose. `SensorRepository` bridges Android callbacks to Kotlin `callbackFlow`s. `AltitudeViewModel` orchestrates sensor data and periodic QNH fetches. `AltitudeCalculator` is a pure object with no Android dependencies.
 
 ## Changelog
+
+### 1.4 (versionCode 4)
+- Barometer no longer required to install. Devices without one show a warning icon (⚠) on barometric fields; tapping explains the sensor is unavailable. GPS altitudes remain fully functional.
 
 ### 1.3 (versionCode 3)
 - Sensor flows throttled to 1 Hz via `sample(1.seconds)` — reduces unnecessary UI recompositions
